@@ -1,0 +1,20 @@
+# Sources — How You Invented the Lightbulb
+
+| # | Claim in script | Source | Link | What the source says | Status |
+|---|---|---|---|---|---|
+| 1 | Torches smoke and can set things on fire | General knowledge (open flame) | — | — | common knowledge |
+| 2 | Electricity between two charcoal rods makes a blazing arc (arc lamp) | Wikipedia, Incandescent light bulb | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Early_pre-commercial_research | "Davy also demonstrated the electric arc, by passing high current between two pieces of charcoal." | verified |
+| 2b | (same, second source) | Wikipedia, Arc lamp | https://en.wikipedia.org/wiki/Arc_lamp#History | Carbon arc "invented by Humphry Davy in the first decade of the 1800s" (year disputed: 1802-1809) | verified |
+| 3 | The rods slowly burn away | Wikipedia, Arc lamp | https://en.wikipedia.org/wiki/Arc_lamp#Carbon_arc_lamp | "The rods are slowly burnt away in use, and the distance between them needs to be regularly adjusted" | verified |
+| 4 | The light is so harsh it's only good for streets / large areas | Wikipedia, Arc lamp | https://en.wikipedia.org/wiki/Arc_lamp#Spectrum | "their harsh, intense output usually limited their use to lighting large areas" | verified |
+| 5 | A thin carbon thread glows when current runs through it | Wikipedia, Incandescent light bulb | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Carbon_filament_and_vacuum | Swan worked with "carbonized paper filaments" | verified |
+| 6 | In open air the hot thread burns up almost instantly | Wikipedia, Incandescent light bulb | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Early_pre-commercial_research | "such wires tended to melt or oxidize very rapidly (burn) in the presence of air" | verified |
+| 7 | (TWIST) Seal in glass, pump out the air: no air = nothing to burn with | Wikipedia, Incandescent light bulb (lead) | https://en.wikipedia.org/wiki/Incandescent_light_bulb | bulb "either evacuated or filled with inert gas to protect the filament from oxidation" | verified |
+| 7b | (same, second source) | Wikipedia, Incandescent light bulb | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Early_pre-commercial_research | "In 1840 ... De la Rue enclosed a coiled platinum filament in a vacuum tube" | verified |
+| 8 | The carbon thread slowly turns the glass black | Wikipedia, Incandescent light bulb | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Carbon_filament_and_vacuum | "avoided the early bulb blackening"; caption "Carbon filament lamps, showing darkening of bulb" | verified |
+| 9 | Bamboo baked into carbon glows for more than a thousand hours | Wikipedia, Incandescent light bulb (Edison section) | https://en.wikipedia.org/wiki/Incandescent_light_bulb#Carbon_filament_and_vacuum | carbonized bamboo filament "could last more than 1200 hours" | **USER CHECK** (fetch saw only a summary of this section) |
+| 9b | (bamboo filament existed) | Wikipedia, Edison light bulb | https://en.wikipedia.org/wiki/Edison_light_bulb#History | "the carbonized bamboo filament used previously" | verified |
+| 10 | Push it brighter and the bamboo (carbon) falls apart | General physics: hotter carbon filament evaporates faster | — | not quoted | **USER CHECK** (needs a source or rewrite) |
+| 11 | Tungsten replaced bamboo; more efficient, longer-lasting | Wikipedia, Edison light bulb | https://en.wikipedia.org/wiki/Edison_light_bulb#History | "In 1904 a tungsten filament was invented by ... Just and ... Hanaman, and was more efficient and longer-lasting than the carbonized bamboo filament" | verified |
+| 12 | Tungsten: highest melting point of all metals | Wikipedia, Tungsten | https://en.wikipedia.org/wiki/Tungsten#Physical_properties | melting point "3695 K (3422 °C)"; highest of pure metals | verified (say "metal", never "element") |
+| 13 | (JOKE) A cartel fined makers whose bulbs lasted over 1,000 hours | Wikipedia, Phoebus cartel | https://en.wikipedia.org/wiki/Phoebus_cartel#Purpose | "The cartel tested their bulbs and fined manufacturers for bulbs that lasted more than 1,000 hours." Standard set in 1925 | verified |

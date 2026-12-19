@@ -9,10 +9,18 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.550",
     "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "^4.0.550",
+    "@types/three": "0.170.0",
+    "postprocessing": "6.36.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.550"
+    "remotion": "4.0.550",
+    "three": "0.170.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.550",
